@@ -2,6 +2,9 @@
 /**
  * slab-knowledge-mcp — MCP server for Slab knowledge bases.
  *
+ * Copyright 2026 Ramon de Noronha
+ * Licensed under the EUPL, Version 1.2 only. See LICENSE in the repository root.
+ *
  * Transport: stdio (subprocess of the MCP client, e.g. Claude Desktop).
  *
  * Configuration via environment variables:

@@ -1,7 +1,7 @@
 {
   "name": "slab-knowledge-mcp",
   "version": "0.1.0",
-  "description": "MCP server for Slab knowledge base — full coverage of posts, topics, users, and comments with markdown↔Quill Delta conversion.",
+  "description": "MCP server for Slab knowledge bases — built around what actually works in the Slab GraphQL API (syncPost), not what the schema advertises.",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
