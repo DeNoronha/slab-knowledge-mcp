@@ -29,7 +29,7 @@ Read tools render Slab's stored Quill ops as markdown for human/LLM consumption.
 ## Installation
 
 ```bash
-git clone https://github.com/denoronha/slab-knowledge-mcp.git
+git clone https://github.com/DeNoronha/slab-knowledge-mcp.git
 cd slab-knowledge-mcp
 npm install
 npm run build
