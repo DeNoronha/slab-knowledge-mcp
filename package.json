@@ -1,0 +1,45 @@
+{
+  "name": "slab-knowledge-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Slab knowledge base — full coverage of posts, topics, users, and comments with markdown↔Quill Delta conversion.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "slab-knowledge-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "inspect": "npx @modelcontextprotocol/inspector node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "slab",
+    "knowledge-base",
+    "claude",
+    "documentation"
+  ],
+  "author": "Ramon de Noronha",
+  "license": "EUPL-1.2",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "graphql": "^16.9.0",
+    "graphql-request": "^7.1.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.5.0",
+    "typescript": "^5.5.4"
+  }
+}
